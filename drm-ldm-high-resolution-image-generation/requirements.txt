@@ -1,0 +1,9 @@
+numpy
+torch
+torchvision
+requests
+Pillow
+tqdm
+diffusers
+transformers
+accelerate
